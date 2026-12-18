@@ -169,6 +169,8 @@ const naveen = {
 | **Embedded C / IoT** | Proficient | `██████████████████░░░░` **80%** |
 | **Digital Logic Design** | Proficient | `█████████████████░░░░░` **78%** |
 | **C / C++ / Python** | Proficient | `████████████████░░░░░░` **75%** |
+| **Java** | Proficient | `████████████████░░░░░░` **75%** |
+| **SQL** | Proficient | `███████████████░░░░░░░` **70%** |
 | **SystemVerilog & DV** | Learning | `█████████████░░░░░░░░` **65%** |
 
 ---
