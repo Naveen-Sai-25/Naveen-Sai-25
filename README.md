@@ -30,7 +30,7 @@
 const naveen = {
   name: "Challa Naga Sai Lakshmi Naveen",
   degree: "B.Tech ECE @ Aditya University",
-  batch: "2024 – 2028 | CGPA: 8.32",
+  batch: "2024 – 2028 | CGPA: 8.34",
   interests: [
     "RTL Design",
     "Digital Design",
@@ -40,11 +40,13 @@ const naveen = {
   ],
   internships: [
     "IoT & Embedded @ Eduexpose",
-    "AI/ML @ IIT Guwahati"
+    "VLSI @ Technical Hub"
   ],
   skills: [
     "Verilog",
     "SystemVerilog",
+    "Java",
+    "Sql",
     "C/C++",
     "Python"
   ],
@@ -63,7 +65,7 @@ const naveen = {
 
 🌱 Currently expanding my expertise in **SystemVerilog**, **Digital Verification**, and modern **ASIC Design & Verification** methodologies.
 
-💼 Completed internships in **IoT & Embedded Systems** and **Artificial Intelligence & Machine Learning**, gaining practical experience in embedded hardware, cloud platforms, and intelligent systems.
+💼 Completed internships in **IoT & Embedded Systems** and **RTL Design**, gaining practical experience in embedded hardware, cloud platforms, and intelligent systems.
 
 📜 Certified by **Cadence** in **Verilog Language & Applications**, **Digital IC Design Fundamentals**, and **Semiconductor 101**, strengthening my foundation in semiconductor design.
 
@@ -82,7 +84,7 @@ const naveen = {
 
 | Degree | Institution | Duration | Score |
 |:--------|:------------|:--------:|:-----:|
-| **B.Tech – Electronics & Communication Engineering** | **Aditya University, Surampalem, Andhra Pradesh** | **2024 – 2028** | **CGPA: 8.32 / 10.0** |
+| **B.Tech – Electronics & Communication Engineering** | **Aditya University, Surampalem, Andhra Pradesh** | **2024 – 2028** | **CGPA: 8.34 / 10.0** |
 | **Intermediate (MPC)** | **Aditya Junior College, Kakinada (BIEAP)** | **2021 – 2023** | **85.3%** |
 
 </div>
@@ -98,7 +100,7 @@ const naveen = {
 ┌────────────────────┐  ┌────────────────────────┐  ┌────────────────────────┐  ┌────────────────────┐
 │ B.Tech (ECE)       │─▶│ VLSI Design Journey    │─▶│ Industry Experience   │─▶│ RTL Engineer      │
 │ Programming Basics │  │         DELD           │  │ IoT @ Eduexpose        │  │ D&V Engineer       │
-│ Problem Solving    │  │ Verilog • HDLBits      │  │ AI/ML @ IIT Guwahati   │  │ Dream Career       │
+│ Problem Solving    │  │ Verilog • HDLBits      │  │ VLSI @ Technical Hub   │  │ Dream Career       │
 └────────────────────┘  └────────────────────────┘  └────────────────────────┘  └────────────────────┘
 ```
 
