@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0080ff,60:00d4ff,100:0d1117&height=220&section=header&text=Challa%20Naga%20Sai%20Lakshmi%20Naveen&fontSize=40&fontColor=ffffff&fontAlignY=40&desc=VLSI%20%7C%20RTL%20Design%20%7C%20Embedded%20Systems%20%7C%20IoT&descAlignY=62&descSize=16&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1200&color=00D4FF&center=true&vCenter=true&width=900&lines=Electronics+for+Effective+Communication+Through+Engineering;RTL+Design+%26+Digital+Logic+Developer;110%2B+HDLBits+Solved+%7C+250%2B+Coding+Problems;IoT+%26+Embedded+Systems+Intern+%40+Eduexpose;AIML+Intern+%40+IIT+Guwahati;Cadence+Certified+in+Digital+IC+Design+%26+Verilog" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=1200&color=00D4FF&center=true&vCenter=true&width=900&lines=Electronics+for+Effective+Communication+Through+Engineering;RTL+Design+%26+Digital+Logic+Developer;110%2B+HDLBits+Solved+%7C+250%2B+Coding+Problems;IoT+%26+Embedded+Systems+Intern+%40+Eduexpose;Cadence+Certified+in+Digital+IC+Design+%26+Verilog" alt="Typing SVG" />
 
 <br/>
 
