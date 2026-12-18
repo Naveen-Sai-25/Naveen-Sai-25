@@ -214,30 +214,30 @@ const naveen = {
 
 <td width="50%" valign="top">
 
-### 🏛️ AI & Machine Learning Intern
+### 🏛️ RTL Design Intern
 
-**🏢 IIT Guwahati**  
-`June 2026 – July 2026`
+**🏢 Technical Hub**  
+`[Month 2026 – Month 2026]`
 
 ![Status](https://img.shields.io/badge/Status-Completed-22C55E?style=flat-square)
-![Domain](https://img.shields.io/badge/Domain-AI%20%26%20Machine%20Learning-2563EB?style=flat-square)
+![Domain](https://img.shields.io/badge/Domain-RTL%20Design-FF6B35?style=flat-square)
 
-> Worked on machine learning workflows involving data preprocessing, model development, and performance evaluation.
+> Gained practical knowledge of RTL design concepts, digital logic implementation, and hardware description languages using Verilog and SystemVerilog.
 
 #### ⚙️ Technologies Used
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Verilog](https://img.shields.io/badge/Verilog-FF6B35?style=flat-square)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-007ACC?style=flat-square)
+![Digital Logic](https://img.shields.io/badge/Digital%20Logic-2563EB?style=flat-square)
+![EDA Tools](https://img.shields.io/badge/EDA%20Tools-6A5ACD?style=flat-square)
 
 #### ✨ Key Contributions
 
-- 📊 Developed end-to-end data preprocessing pipelines.
-- 🤖 Built and evaluated machine learning models.
-- 📈 Performed feature engineering and model validation.
-- ⚡ Applied AI techniques to real-world datasets.
+- 🔧 Practiced RTL design using Verilog HDL.
+- 💻 Designed and implemented combinational and sequential circuits.
+- ⚙️ Developed and simulated digital logic modules.
+- 🧪 Explored functional verification and testbench development.
+- 📘 Strengthened fundamentals of digital design and hardware modeling.
 
 </td>
 
